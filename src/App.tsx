@@ -693,7 +693,7 @@ function ContactCTA() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-          <a href="mailto:hello@sukunstudio.com" className="button-light h-[52px] px-7">
+          <a href="mailto:sukunstudioofficial@gmail.com" className="button-light h-[52px] px-7">
             Send Email
             <ChevronRight className="h-5 w-5" />
           </a>
