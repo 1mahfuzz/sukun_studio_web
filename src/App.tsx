@@ -190,7 +190,7 @@ const PORTFOLIO_VIDEOS = [
 const NAV_LINKS = ['Services', 'Workflow', 'Portfolio', 'About'];
 
 const HERO_STATS = [
-  {value: '100+', label: 'Projects delivered'},
+  {value: '200+', label: 'Projects delivered'},
   {value: '6+', label: 'Creative service lanes'},
   {value: '4K', label: 'Production-ready output'},
 ];
@@ -551,7 +551,7 @@ function WhySukun() {
             className="h-full min-h-[360px] w-full object-cover"
           />
           <div className="studio-panel-caption">
-            <span>100+</span>
+            <span>200+</span>
             <p>Projects successfully delivered for global tech brands.</p>
           </div>
         </motion.div>
