@@ -404,10 +404,10 @@ function Hero() {
           className="relative z-10 order-1 lg:order-2"
         >
           <span className="eyebrow">Production • Post • Animation</span>
-          <h1 className="mt-6 max-w-[760px] font-space-grotesk text-[clamp(2.85rem,5.7vw,5.35rem)] font-bold leading-[0.94] text-white">
+          <h1 className="hero-title mt-6 max-w-[760px] text-[clamp(2.85rem,5.7vw,5.35rem)] font-bold leading-[1.04] text-white">
             <span className="block">Premium Video</span>
-            <span className="block"><span className="text-violet-200">Production</span> for Modern</span>
-            <span className="block">Digital Brands</span>
+            <span className="block"><span className="text-violet-200">Production</span> for any</span>
+            <span className="block">modern brands</span>
           </h1>
           <p className="mt-7 max-w-2xl text-base leading-8 text-secondary md:text-lg">
             Sukun Studio is a full-service creative production studio

@@ -10,6 +10,7 @@
   --font-syne: "Syne", sans-serif;
   --font-space-grotesk: "Space Grotesk", sans-serif;
   --font-poppins: "Poppins", sans-serif;
+  --font-hind-siliguri: "Hind Siliguri", sans-serif;
 
   --radius-lg: 8px;
   --radius-xl: 8px;
@@ -195,6 +196,10 @@
     background-size: 104px 104px;
     opacity: 0.16;
     mask-image: linear-gradient(to bottom, black, transparent 82%);
+  }
+
+  .hero-title {
+    @apply font-hind-siliguri tracking-[-0.01em];
   }
 
   .hero-grid .eyebrow {
